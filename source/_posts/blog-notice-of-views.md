@@ -8,6 +8,8 @@ tags:
   - 编程
 categories:
   - 编程
+top: true
+sticky: 1
 cover: https://pic.mc118cn.cn/images/notice-of-views.jpg
 ---
   

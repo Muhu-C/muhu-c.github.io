@@ -3,8 +3,6 @@ title: 公告
 date: 2025-08-27 09:56:03
 tags: 公告
 categories: 生活
-top: true
-sticky: 1
 cover: https://pic.mc118cn.cn/images/notice.jpg
 ---
 
